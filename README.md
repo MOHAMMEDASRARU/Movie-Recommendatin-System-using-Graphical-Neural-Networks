@@ -1,0 +1,2 @@
+# Movie-Recommendatin-System-using-Graphical-Neural-Networks
+Developed a movie recommendation system using LightGCN based on user–movie interaction graph Utilizes MovieLens 100K dataset to generate personalized recommendations Provides features like recommendations, movie search, trending movies through Streamlit UI Displays GNN-based scores and filtering options for better recommendation accuracy 
