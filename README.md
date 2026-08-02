@@ -1,5 +1,5 @@
 # Movie-Recommendatin-System-using-Graphical-Neural-Networks
-Developed a movie recommendation system using LightGCN based on user–movie interaction graph Utilizes MovieLens 100K dataset to generate personalized recommendations Provides features like recommendations, movie search, trending movies through Streamlit UI Displays GNN-based scores and filtering options for better recommendation accuracy 
+I have Developed a movie recommendation system using LightGCN based on user–movie interaction graph Utilizes MovieLens 100K dataset to generate personalized recommendations Provides features like recommendations, movie search, trending movies through Streamlit UI Displays GNN-based scores and filtering options for better recommendation accuracy.
 The system uses Graph Neural Networks (LightGCN) to model user–movie relationships 
 “LightGCN learns user preferences by aggregating information from neighboring nodes in the graph.”
 Represents users and movies as nodes connected through ratings (edges) 
