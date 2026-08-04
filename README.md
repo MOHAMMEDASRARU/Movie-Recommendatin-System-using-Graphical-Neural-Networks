@@ -1,4 +1,4 @@
-#🎬 Movie Recommendation System using Graphical Neural Networks
+🎬 Movie Recommendation System using Graphical Neural Networks
  
 📖 Overview
 
