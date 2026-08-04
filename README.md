@@ -1,5 +1,5 @@
-# Movie-Recommendatin-System-using-Graphical-Neural-Networks
-🎬 Movie Recommendation System using LightGCN
+#🎬 Movie Recommendation System using Graphical Neural Networks
+ 
 📖 Overview
 
 The Movie Recommendation System is an AI-powered application that leverages Light Graph Convolutional Networks (LightGCN) to generate personalized movie recommendations based on user–movie interaction data. Built using the MovieLens 100K dataset, the system models users and movies as nodes in a graph, where user ratings represent the relationships between them.
